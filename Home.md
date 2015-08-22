@@ -22,4 +22,7 @@ https://formstone.it/components/
 ## 下弹框　dropdown
 https://formstone.it/components/dropdown/
 
+##　异步加载
+https://formstone.it/components/asap/
+
 
