@@ -12,7 +12,7 @@ https://github.com/braitsch/node-login
 
 https://github.com/visionmedia/page.js
 
-##　分页插件　
+## 分页插件　
 https://github.com/pgkk/kkpager
 https://github.com/component/pager
 
