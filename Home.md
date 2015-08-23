@@ -28,3 +28,7 @@ https://formstone.it/components/asap/
 ## bootstrap例子参考网站
 http://bootsnipp.com/
 
+## 上传文件功能
+
+https://github.com/blueimp/jQuery-File-Upload
+
