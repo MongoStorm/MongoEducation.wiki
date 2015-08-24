@@ -32,3 +32,6 @@ http://bootsnipp.com/
 
 https://github.com/blueimp/jQuery-File-Upload
 
+## session插件
+
+https://github.com/expressjs/session
