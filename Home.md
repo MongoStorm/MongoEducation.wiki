@@ -15,6 +15,7 @@ https://github.com/visionmedia/page.js
 ## 分页插件　
 https://github.com/pgkk/kkpager
 https://github.com/component/pager
+https://github.com/esimakin/twbs-pagination
 
 ## 前端插件
 https://formstone.it/components/
